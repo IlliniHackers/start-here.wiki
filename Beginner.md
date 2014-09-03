@@ -1,4 +1,4 @@
-# First you gotta set up your environment depending on what technology you would like to use:
+# Set up your environment:
 
 ## For Mac:
 
