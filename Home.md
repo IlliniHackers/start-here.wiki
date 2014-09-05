@@ -2,6 +2,4 @@ This wiki will serve as a collection of learning material for hacking and progra
 
 ##[PLEASE READ THESE RULES!](https://github.com/IlliniHackers/start-here/wiki/Rules----PLEASE-READ!)
 
-[**Setup guides! What do I need to get running?**](https://github.com/IllinoisHackers/start-here/wiki/Beginner)
-
 [**Guides for Beginners -- How do I start hacking?**](https://github.com/IllinoisHackers/start-here/wiki/Beginner)
