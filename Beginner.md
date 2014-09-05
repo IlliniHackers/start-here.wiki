@@ -17,8 +17,9 @@ v=FshRArXrEcM)
  
 ## For Windows:
 
-1. Using a VM
+### Basics:
+[ConEmu](https://code.google.com/p/conemu-maximus5/) and [VM's](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=what%20is%20a%20virtual%20machine):
+[**Want to get a terminal-like environment in Windows? Check this out!**](http://scotch.io/bar-talk/get-a-functional-and-sleek-console-in-windows)
 
-2. Using ConEmu + Chocolatey
-
-3. Using Cow / Cygwin
+Linux like package manager **[Chocolatey](https://chocolatey.org/)**:
+[**Wait..how about a package manager?**](http://www.youtube.com/watch?v=YyjiEDDufzU)
