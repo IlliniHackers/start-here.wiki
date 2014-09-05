@@ -19,6 +19,7 @@ v=FshRArXrEcM)
 
 ### Basics:
 [ConEmu](https://code.google.com/p/conemu-maximus5/) and [VM's](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=what%20is%20a%20virtual%20machine):
+
 [**Want to get a terminal-like environment in Windows? Check this out!**](http://scotch.io/bar-talk/get-a-functional-and-sleek-console-in-windows)
 
 Linux like package manager **[Chocolatey](https://chocolatey.org/)**:
