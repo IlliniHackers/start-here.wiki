@@ -23,4 +23,5 @@ v=FshRArXrEcM)
 [**Want to get a terminal-like environment in Windows? Check this out!**](http://scotch.io/bar-talk/get-a-functional-and-sleek-console-in-windows)
 
 Linux like package manager **[Chocolatey](https://chocolatey.org/)**:
+
 [**Wait..how about a package manager?**](http://www.youtube.com/watch?v=YyjiEDDufzU)
