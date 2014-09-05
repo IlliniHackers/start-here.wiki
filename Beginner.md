@@ -14,6 +14,11 @@
 2. [Setting up your Web Development environment -- Python -- Django](http://www.youtube.com/watch?
 v=FshRArXrEcM)
 
-3.
  
 ## For Windows:
+
+1. Using a VM
+
+2. Using ConEmu + Chocolatey
+
+3. Using Cow / Cygwin
