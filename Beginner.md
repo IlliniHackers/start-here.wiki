@@ -3,9 +3,9 @@
 ## For Mac:
 
 ### Basics:
-**[What is actually the terminal? Great question!](http://www.youtube.com/watch?v=-Vl4rpZVA6I&list=UUNpkp93kWg2XKKGjfbUPnKA)**
+**[What is actually the terminal?](http://www.youtube.com/watch?v=-Vl4rpZVA6I&list=UUNpkp93kWg2XKKGjfbUPnKA) Great question!**
 
-**[Do you know how to work with the terminal? Great now set up your environment (Recommended)](http://www.youtube.com/watch?v=T8DS3bZL5LM)**
+**Do you know how to work with the terminal? [Great now set up your environment (Recommended)](http://www.youtube.com/watch?v=T8DS3bZL5LM)**
 
  
 ## For Windows:
@@ -13,11 +13,11 @@
 ### Basics:
 [ConEmu](https://code.google.com/p/conemu-maximus5/) and [VM's](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=what%20is%20a%20virtual%20machine):
 
-[**Want to get a terminal-like environment in Windows? Check this out!**](http://scotch.io/bar-talk/get-a-functional-and-sleek-console-in-windows)
+**Want to get a terminal-like environment in Windows? [Check this out!](http://scotch.io/bar-talk/get-a-functional-and-sleek-console-in-windows)**
 
 Linux like package manager **[Chocolatey](https://chocolatey.org/)**:
 
-[**Wait..how about a package manager?**](http://www.youtube.com/watch?v=YyjiEDDufzU)
+[**Wait... what about a package manager?**](http://www.youtube.com/watch?v=YyjiEDDufzU)
 
 ##GENERAL:
 ###Text editors
