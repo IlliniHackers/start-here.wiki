@@ -26,7 +26,10 @@ Wait... [**what about a package manager?**](http://www.youtube.com/watch?v=YyjiE
      * **[Learn Vim Progressively (highly recommended)](http://yannesposito.com/Scratch/en/blog/Learn-Vim-Progressively/)**
      * **[MacVim](https://github.com/b4winckler/macvim/releases) (Provides a user interface layer to Vim in OS X)**
           * **[Swap your 'Caps Lock' and 'Escape' keys -- Very useful for Vim (OS X)](https://pqrs.org/osx/karabiner/faq.html.en#capslock)**
-   1. gVim
+     * **[gVim (on Windows)](http://www.vim.org/ugrankar.pdf)**
+     * New! **[vimr](http://vimr.org/)** (OS X only -- vim with more GUI around -- eliminates the need of NERDTree)
+     * Already using Vim? (Not for beginners!) **[Here's a robust distribution of useful plugins](http://vim.spf13.com/)**
+
    1. emacs
 
 ####2. GUI text editors:
