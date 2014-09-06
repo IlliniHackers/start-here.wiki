@@ -7,13 +7,6 @@
 
 **[Do you know how to work with the terminal? Great now set up your environment (Recommended)](http://www.youtube.com/watch?v=T8DS3bZL5LM)**
 
-####Web Development environment setup:
-
-1. [Setting up your Web Development environment -- Node.js](http://www.youtube.com/watch?v=2Pjfs6lxFGo)
-
-2. [Setting up your Web Development environment -- Python -- Django](http://www.youtube.com/watch?
-v=FshRArXrEcM)
-
  
 ## For Windows:
 
@@ -25,3 +18,22 @@ v=FshRArXrEcM)
 Linux like package manager **[Chocolatey](https://chocolatey.org/)**:
 
 [**Wait..how about a package manager?**](http://www.youtube.com/watch?v=YyjiEDDufzU)
+
+##GENERAL:
+###Text editors
+1. Legacy text editors (Vim / Emacs):
+   * Vim (System installed in various Linux distributions & OS X)
+   * MacVim (Provides a user interface layer to Vim in OS X)
+     * [Swap your 'Caps Lock' and 'Escape' keys -- Very useful for Vim (OS X)](https://pqrs.org/osx/karabiner/faq.html.en#capslock)
+   * gVim
+2. GUI text editors:
+   * Sublime Text 3 -- Multiplatform
+   * Brackets.io -- Multiplatform
+   * Atom.io -- Multiplatform
+
+####Web Development environment setup:
+
+1. [Setting up your Web Development environment -- Node.js](http://www.youtube.com/watch?v=2Pjfs6lxFGo)
+
+2. [Setting up your Web Development environment -- Python -- Django](http://www.youtube.com/watch?
+v=FshRArXrEcM)
