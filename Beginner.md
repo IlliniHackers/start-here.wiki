@@ -23,9 +23,10 @@ Linux like package manager **[Chocolatey](https://chocolatey.org/)**:
 ###Text editors
 1. Legacy text editors (Vim / Emacs):
    * Vim (System installed in various Linux distributions & OS X)
-   * MacVim (Provides a user interface layer to Vim in OS X)
+   * [MacVim](https://github.com/b4winckler/macvim/releases) (Provides a user interface layer to Vim in OS X)
      * [Swap your 'Caps Lock' and 'Escape' keys -- Very useful for Vim (OS X)](https://pqrs.org/osx/karabiner/faq.html.en#capslock)
    * gVim
+   * emacs
 2. GUI text editors:
    * [Sublime Text 3 -- Multiplatform](http://www.sublimetext.com/3/)
    * [Brackets.io -- Multiplatform](http://brackets.io/)
