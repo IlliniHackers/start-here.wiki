@@ -27,6 +27,7 @@ Wait... [**what about a package manager?**](http://www.youtube.com/watch?v=YyjiE
      * [Swap your 'Caps Lock' and 'Escape' keys -- Very useful for Vim (OS X)](https://pqrs.org/osx/karabiner/faq.html.en#capslock)
    * gVim
    * emacs
+
 ####2. GUI text editors:
    * [Sublime Text 3 -- Multiplatform](http://www.sublimetext.com/3/)
    * [Brackets.io -- Multiplatform](http://brackets.io/)
