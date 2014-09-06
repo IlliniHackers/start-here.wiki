@@ -25,7 +25,7 @@ Wait... [**what about a package manager?**](http://www.youtube.com/watch?v=YyjiE
    1. Vim (System installed in various Linux distributions & OS X)
      * **[Learn Vim Progressively ](http://yannesposito.com/Scratch/en/blog/Learn-Vim-Progressively/)** **(highly recommended)**
      * **[MacVim](https://github.com/b4winckler/macvim/releases)** (Provides a user interface layer to Vim in OS X)
-          * **[Swap your 'Caps Lock' and 'Escape' keys -- Very useful for Vim (OS X)](https://pqrs.org/osx/karabiner/faq.html.en#capslock)**
+          * **[Swap your 'Caps Lock' and 'Escape' keys (OS X)] (https://pqrs.org/osx/karabiner/faq.html.en#capslock)** (Very useful for Vim)
      * **[gVim (on Windows)](http://www.vim.org/ugrankar.pdf)**
      * New! **[vimr](http://vimr.org/)** (OS X only -- vim with more GUI around -- eliminates the need of NERDTree)
      * Already using Vim? **(Not for beginners!)** **[Here's a robust distribution of useful plugins](http://vim.spf13.com/)**
