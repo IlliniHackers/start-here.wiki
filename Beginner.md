@@ -27,9 +27,9 @@ Linux like package manager **[Chocolatey](https://chocolatey.org/)**:
      * [Swap your 'Caps Lock' and 'Escape' keys -- Very useful for Vim (OS X)](https://pqrs.org/osx/karabiner/faq.html.en#capslock)
    * gVim
 2. GUI text editors:
-   * Sublime Text 3 -- Multiplatform
-   * Brackets.io -- Multiplatform
-   * Atom.io -- Multiplatform
+   * [Sublime Text 3 -- Multiplatform](http://www.sublimetext.com/3/)
+   * [Brackets.io -- Multiplatform](http://brackets.io/)
+   * [Atom.io -- Multiplatform](http://atom.io/)
 
 ####Web Development environment setup:
 
