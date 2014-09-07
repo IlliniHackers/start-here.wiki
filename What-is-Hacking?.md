@@ -1,4 +1,4 @@
-## What is hacking?
+## What is Hacking?
 
 > Whatever you may have heard about hackers, the truth is they do something really, really well: discover. Hackers are motivated, resourceful, and creative. They get deeply into how things work, to the point that they know how to take control of them and change them into something else. This lets them re-think even big ideas because they can really dig to the bottom of how things function.[Opensource](http://opensource.com/education/14/2/teach-hacking-schools-open-education)
 
