@@ -41,12 +41,14 @@ Kinect was originally designed for gaming use on the Xbox. However, hackers took
 
 Microsoft later on decided to release a Windows supporting [software development kit](http://www.microsoft.com/en-us/kinectforwindows/) but the hacker community made sure it to make a compatible environment for the rest of the platforms
 
-Non-Windows Users: Before you go out and buy a Kinect make sure that you have the compatible version for your platform 
+**Non-Windows Users:** Before you go out and buy a Kinect make sure that you have the compatible version for your platform 
 
 * [Kinect + Processing: Multi-platform visualization with Kinect](http://shiffman.net/p5/kinect/)
+    * **Note:** If you decided to do visualization with Kinect, you might want to look at our 'Hacking for Artists' sections
 
 * [Skanect: Turns your Kinect to a 3D scanner](http://skanect.occipital.com/)
 
 * If you would like to use these libraries in your projects go ahead:
     * Xbox 360's Kinect & Kinect for Windows V1: [libfreenect](https://github.com/OpenKinect/libfreenect)
     * Kinect for Windows V2:[libfreenect version 2](https://github.com/OpenKinect/libfreenect2)
+    * [OpenKinect (libfreenect) vs OpenNI (PrimeSense based)](http://stackoverflow.com/questions/6086981/what-is-the-difference-between-openni-and-openkinect)
