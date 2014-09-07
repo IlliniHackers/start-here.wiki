@@ -1,1 +1,0 @@
-Intermediate guides would be posted here!
