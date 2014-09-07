@@ -32,3 +32,4 @@ Linux like package manager **[Chocolatey](https://chocolatey.org/)**:
    * [Brackets.io -- Multiplatform](http://brackets.io/)
    * [Atom.io -- Multiplatform](http://atom.io/)
 
+####3. Git & version control tools:
