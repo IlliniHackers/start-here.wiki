@@ -5,7 +5,7 @@ Getting Started
 
 Electronics & Hardware Hacks
 * [Hardware Hacking Resource](https://github.com/IlliniHackers/start-here/wiki/Hardware-Hacking-Resources)
-* [Circuits & PCBs](https://github.com/IlliniHackers/start-here/wiki/Circuits)
+* [Circuits & PCBs](https://github.com/IlliniHackers/start-here/wiki/Circuits-&-Electronics)
 
 Mobile Development
 * [Android Development Resources](https://github.com/IlliniHackers/start-here/wiki/Android-Development-Resources)
