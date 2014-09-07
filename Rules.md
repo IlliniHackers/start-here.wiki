@@ -1,5 +1,6 @@
-## Please refer to these rules when adding / modifying any sort of content within the wiki:
+##Attention
 
+**Please refer to these rules when adding / modifying any sort of content within the wiki**
 
 1. Choose the content carefully (Don't post insulting, or illegal links),
  if you have any sort of note to add to the content you've posted:
