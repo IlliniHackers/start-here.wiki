@@ -8,5 +8,5 @@ Mobile Development
 * [iOS Development Resources](https://github.com/IlliniHackers/start-here/wiki/iOS-Development-Resoruces)
 
 Web Development
-* [Frontend -- Visual](https://github.com/IlliniHackers/start-here/wiki/Frontend-Development)
-* [Backend -- Logical](https://github.com/IlliniHackers/start-here/wiki/Backend-Development)
+* [Frontend (Visual)](https://github.com/IlliniHackers/start-here/wiki/Frontend-Development)
+* [Backend (Logical)](https://github.com/IlliniHackers/start-here/wiki/Backend-Development)
