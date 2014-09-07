@@ -2,7 +2,7 @@
 
 > Whatever you may have heard about hackers, the truth is they do something really, really well: discover. Hackers are motivated, resourceful, and creative. They get deeply into how things work, to the point that they know how to take control of them and change them into something else. This lets them re-think even big ideas because they can really dig to the bottom of how things function. [Opensource](http://opensource.com/education/14/2/teach-hacking-schools-open-education)
 
-Hacking is the process of creating exciting, useful projects. It does not involve things like gaining access to other computers. Hacking can be applied to every aspect of life, it is essentially a lifestyle that encourages activism, collaboration and exploration.
+Hacking is the process of creating exciting, useful projects. It does not involve things like gaining access to other computers. Hacking can be applied to every aspect of life; it is essentially a lifestyle that encourages activism, collaboration and exploration.
 
 It is our mission as Illini Hackers to encourage an innovative culture around UIUC and Champaign-Urbana as a whole. We indulge in the sharing of ideas, networking, and creative thinking. Join us!
 
