@@ -10,11 +10,19 @@
 
 * Guides will be available here
 
+###[Ruby/Sinatra](http://www.sinatrarb.com/)
+
+* Guides will be available here
+
 ###[Python/Django](https://www.djangoproject.com/)
 
 * Guides will be available here
 
+###[Python/Flask](http://flask.pocoo.org/)
+
+* Guides will be available here
+
+
 ###[Node.js/Express](http://expressjs.com/)
 
 * [Basic Setup of Express + MongoDB](http://scotch.io/tutorials/javascript/build-a-restful-api-using-node-and-express-4) : A straightforward and clear tutorial for setting up Express with MongoDB as the database for a REST-ful web server. 
-
