@@ -3,7 +3,7 @@
 ## For Mac:
 
 ### Basics:
-**[What is actually the terminal?](http://www.youtube.com/watch?v=-Vl4rpZVA6I&list=UUNpkp93kWg2XKKGjfbUPnKA)** Great question!
+**[What is the terminal?](http://www.youtube.com/watch?v=-Vl4rpZVA6I&list=UUNpkp93kWg2XKKGjfbUPnKA)**
 
 Do you know how to work with the terminal? **[Great now set up your environment (Recommended)](http://www.youtube.com/watch?v=T8DS3bZL5LM)**
 
