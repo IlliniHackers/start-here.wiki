@@ -14,8 +14,6 @@ Want to get a terminal-like environment in Windows? **[Check this out!](http://s
 
 Linux like package manager **[Chocolatey](https://chocolatey.org/)**:
 
-Wait... [**what about a package manager?**](http://www.youtube.com/watch?v=YyjiEDDufzU)
-
 ##General:
 ###Text editors
 ####1. Legacy text editors (Vim / Emacs):
