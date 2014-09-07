@@ -1,0 +1,15 @@
+#Front-End
+-------
+
+###HTML
+
+- [MDN Introduction to HTML](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Introduction) : One of the most clear introductions to HTML I have read - Brendan Ryan
+
+###CSS
+
+- [MDN Introduction to CSS](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Getting_started) : A great beginners reference - Brendan Ryan
+- [CSS Tricks](http://css-tricks.com/) An awesome site for exploring CSS snippets and learning common CSS design patters. You will probably run into articles from this site of you google for CSS help a lot. - Brendan Ryan
+
+###Javascipt
+- [MDN (Mozilla Developer Network)](https://developer.mozilla.org/en-US/docs/Web/JavaScript) - 
+- [Codecademy Javascript Course](http://www.codecademy.com/en/tracks/javascript) - An awesome intro to JS which has been well-tested by millions of beginner programmers - Brendan Ryan
