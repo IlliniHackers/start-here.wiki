@@ -16,10 +16,10 @@
 
 ###[Python/Django](https://www.djangoproject.com/)
 
-- [Setting up your Web Development environment -- Python -- Django](http://www.youtube.com/watch?
+* [Setting up your Web Development environment -- Python -- Django](http://www.youtube.com/watch?
 v=FshRArXrEcM)
 
-- [Tango with Django (1.5.4)](http://www.tangowithdjango.com/book/)
+* [Tango with Django (1.5.4)](http://www.tangowithdjango.com/book/)
 
 ###[Python/Flask](http://flask.pocoo.org/)
 
