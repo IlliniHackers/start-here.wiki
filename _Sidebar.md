@@ -3,12 +3,19 @@ Getting Started
 * [Rules](https://github.com/IlliniHackers/start-here/wiki/Rules)
 * [Setup Guides](https://github.com/IlliniHackers/start-here/wiki/Setup-Guides)
 
+Electronics & Hardware Hacks
+[Hardware Hacking Resource](https://github.com/IlliniHackers/start-here/wiki/Hardware-Hacking-Resources
+[Circuits & PCBs]
+
 Mobile Development
 * [Android Development Resources](https://github.com/IlliniHackers/start-here/wiki/Android-Development-Resources)
 * [iOS Development Resources](https://github.com/IlliniHackers/start-here/wiki/iOS-Development-Resoruces)
+
+Visual Hacking
+* [Design Hacks]
+* [Hacking for Artist](https://github.com/IlliniHackers/start-here/wiki/Hacking-for-Artists)
 
 Web Development
 * [Frontend (Visual)](https://github.com/IlliniHackers/start-here/wiki/Frontend-Development)
 * [Backend (Logical)](https://github.com/IlliniHackers/start-here/wiki/Backend-Development)
 
-[Hacking for Artist](https://github.com/IlliniHackers/start-here/wiki/Hacking-for-Artists)
