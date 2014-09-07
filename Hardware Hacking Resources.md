@@ -44,7 +44,7 @@ Microsoft later on decided to release a Windows supporting [software development
 **Non-Windows Users:** Before you go out and buy a Kinect make sure that you have the compatible version for your platform 
 
 * [Kinect + Processing: Multi-platform visualization with Kinect](http://shiffman.net/p5/kinect/)
-    * **Note:** If you decided to do visualization with Kinect, you might want to look at our 'Hacking for Artists' sections
+    * **Note:** If you decided to do visualization with Kinect, you might want to look at our '[Hacking for Artists](https://github.com/IlliniHackers/start-here/wiki/Hacking-for-Artists)' section
 
 * [Skanect: Turns your Kinect to a 3D scanner](http://skanect.occipital.com/)
 
