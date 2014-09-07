@@ -1,3 +1,11 @@
+##Backend Development
+###What is Backend Development?
+Backend Development generally involves developing the core business logic of your application. More specifically, Backend Development is _server-side_ (as opposed to Frontend Development, which is _client-side_).
+
+##Backend Technologies
+###Structured Query Language (SQL)
+A language used to interact with database systems.
+
 ##Backend Frameworks
 ###What are Backend Frameworks?
 Backend Frameworks are frameworks that abstract the core business logic of your application into a higher-level language. Many also include functionality for common tasks such as user authentication and database queries.
