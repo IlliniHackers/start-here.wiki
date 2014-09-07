@@ -17,4 +17,4 @@ Visual Hacking
 
 Web Development
 * [Frontend (Visual)](https://github.com/IlliniHackers/start-here/wiki/Frontend-Development)
-* [Backend (Logics)[https://github.com/IlliniHackers/start-here/wiki/Backend-Development]
+* [Backend (Logics)](https://github.com/IlliniHackers/start-here/wiki/Backend-Development)
