@@ -32,9 +32,3 @@ Linux like package manager **[Chocolatey](https://chocolatey.org/)**:
    * [Brackets.io -- Multiplatform](http://brackets.io/)
    * [Atom.io -- Multiplatform](http://atom.io/)
 
-####Web Development environment setup:
-
-1. [Setting up your Web Development environment -- Node.js](http://www.youtube.com/watch?v=2Pjfs6lxFGo)
-
-2. [Setting up your Web Development environment -- Python -- Django](http://www.youtube.com/watch?
-v=FshRArXrEcM)
