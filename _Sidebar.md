@@ -13,8 +13,8 @@ Mobile Development
 
 Visual Hacking
 * [UI & Design Hacks](https://github.com/IlliniHackers/start-here/wiki/Design-Hacks)
-* [Hacking for Artist](https://github.com/IlliniHackers/start-here/wiki/Hacking-for-Artists)
+* [Hacking for Artists](https://github.com/IlliniHackers/start-here/wiki/Hacking-for-Artists)
 
 Web Development
 * [Frontend (Visual)](https://github.com/IlliniHackers/start-here/wiki/Frontend-Development)
-* [Backend (Logics)](https://github.com/IlliniHackers/start-here/wiki/Backend-Development)
+* [Backend (Logic)](https://github.com/IlliniHackers/start-here/wiki/Backend-Development)
