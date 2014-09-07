@@ -10,3 +10,5 @@ Mobile Development
 Web Development
 * [Frontend (Visual)](https://github.com/IlliniHackers/start-here/wiki/Frontend-Development)
 * [Backend (Logical)](https://github.com/IlliniHackers/start-here/wiki/Backend-Development)
+
+[Hacking for Artist](https://github.com/IlliniHackers/start-here/wiki/Hacking-for-Artists)
