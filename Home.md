@@ -2,7 +2,9 @@ This wiki will serve as a collection of learning material for hacking and progra
 
 ##[PLEASE READ THESE RULES!](https://github.com/IlliniHackers/start-here/wiki/Rules)
 
-**How do I start hacking? [Setup your system!](https://github.com/IllinoisHackers/start-here/wiki/Getting-Started)**
+** * How do I start hacking? [Setup your system!](https://github.com/IllinoisHackers/start-here/wiki/Getting-Started)**
 
 
-**Don't forget to check out all the cool sections we have on the right--->**
+** * Don't forget to check out all the cool sections we have on the right--->**
+
+* We're lacking content in the iOS, Android and Design sections, so if any of you have some content, don't be shy to add it up!
