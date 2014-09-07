@@ -1,3 +1,5 @@
+#Hardware & Platforms
+
 There are a couple of major platforms out there that allow us to hack hardware.
 
 ## Arduino
