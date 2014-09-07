@@ -52,3 +52,8 @@ Microsoft later on decided to release a Windows supporting [software development
     * Xbox 360's Kinect & Kinect for Windows V1: [libfreenect](https://github.com/OpenKinect/libfreenect)
     * Kinect for Windows V2:[libfreenect version 2](https://github.com/OpenKinect/libfreenect2)
     * [OpenKinect (libfreenect) vs OpenNI (PrimeSense based)](http://stackoverflow.com/questions/6086981/what-is-the-difference-between-openni-and-openkinect)
+
+## Pebble
+
+## Google Glass
+
