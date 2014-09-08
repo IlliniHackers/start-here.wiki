@@ -58,3 +58,13 @@ Microsoft later on decided to release a Windows supporting [software development
 
 ## Google Glass
 
+## Oculus Rift & Other VR Headsets
+* [Oculus SDK]
+**There are a couple of major options for programming games & 3D applications to use with the Oculus:**
+ - [Unity (Commercial -- Free)](http://unity3d.com/learn)
+ - [Unreal Engine (Commercial -- Paid)](https://docs.unrealengine.com/latest/INT/GettingStarted/index.html)
+ - [Torque 3D (Open Source)](http://www.garagegames.com/products/torque-3d)
+ - [Blender (Open Source)](http://www.blender.org/)
+**Open source libraries supporting Oculus:**
+ - [OpenHMD (Imersive gaming library)](https://github.com/OpenHMD/OpenHMD)
+ - [libovr (C implementation of the Oculus Rift SDK)(https://github.com/ultranbrown/libovr_nsb)
