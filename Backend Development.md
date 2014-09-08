@@ -21,5 +21,5 @@ A python-based micro web-framework, by micro web-framework, it means, that only 
 
 Using a micro web-framework allows us to fully customize and optimize our systems, this might be an option for those who want to learn by building a system of their own (challenging but rewarding), or those who are already experienced with Rails or Django and want to dive deeper.
 
-- [flaskify (developed by @hilalh)](https://github.com/hilalh/flaskify
+- [flaskify (developed by @hilalh)](https://github.com/hilalh/flaskify)
 A boilerplate code that includes several components added to flask.
