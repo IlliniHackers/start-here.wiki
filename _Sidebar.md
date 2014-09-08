@@ -1,6 +1,6 @@
 Getting Started
 * [What's hacking?](https://github.com/IlliniHackers/start-here/wiki/What-is-Hacking%3F)
-* [Rules](https://github.com/IlliniHackers/start-here/wiki/Rules)
+* [Rules](https://github.com/IlliniHackers/start-here/wiki/Wiki-Rules)
 * [Setup Guides](https://github.com/IlliniHackers/start-here/wiki/Setup-Guides)
 
 Electronics & Hardware Hacks
