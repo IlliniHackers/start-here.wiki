@@ -9,12 +9,11 @@ Backend Development generally involves developing the core business logic of you
 A language used to interact with database systems.
 
 ###REST
+An architectural standard implemented by the majority of web and network applications. This standard allows communication between the server and the client.
 
 ###Node.js
 Node.js allows us to run Javascript on the server side in addition to the client side thanks to [Google's V8 engine](https://code.google.com/p/v8/). This mean we could use Javascript as full-stack (both for frontend and backend purposes)
 
-
-An architectural standard implemented by the majority of web and network applications. This standard allows communication between the server and the client.
 
 - [What is REST?](http://www.restapitutorial.com/lessons/whatisrest.html) How do apps communicate with the server?
 
