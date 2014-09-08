@@ -72,4 +72,4 @@ Microsoft later on decided to release a Windows supporting [software development
 **Open source libraries supporting Oculus:**
 
  - [OpenHMD (Imersive gaming library)](https://github.com/OpenHMD/OpenHMD)
- - [libovr (C implementation of the Oculus Rift SDK)(https://github.com/ultranbrown/libovr_nsb)
+ - [libovr (C implementation of the Oculus Rift SDK)](https://github.com/ultranbrown/libovr_nsb)
