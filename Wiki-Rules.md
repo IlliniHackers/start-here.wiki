@@ -17,7 +17,7 @@
       bracket, OR, the description includes the full content -- copying from a video is not fun.
 
 ##&&
-* How do I style my content ?
+* Content Styling Guides
  - [Markdown guide](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
  - [GitHub flavored Markdown](https://help.github.com/articles/github-flavored-markdown)
 
