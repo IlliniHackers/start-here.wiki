@@ -2,14 +2,14 @@
 
 **Please refer to these rules when adding / modifying any sort of content within the wiki. Anything/anyone that does not follow this guide will be removed**
 
-1. **Choose the content carefully** 
+1. **Choose Content Carefully** 
  * Don't post insulting, or illegal links
  * If you have any sort of note to add to the content you've posted:
 ```Please make sure to add it inside of a code bracket as such```
 
-2. **Add your name** next to the links you're posting -- we want you to take credit!
+2. **Add Your Name** next to the links you're posting -- we want you to take credit!
 
-3. **Don't post lengthy videos** 
+3. **Don't Post Lengthy Videos** 
  * Videos should be under 10min
  * Video posts should have a detailed description and links
  * Lecture Videos can be over 10min (post in lecture section)
