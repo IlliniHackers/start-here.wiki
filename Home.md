@@ -5,7 +5,7 @@ Make sure you read our [rules and guidelines](https://github.com/IlliniHackers/s
 
 If you have any questions, suggestions or ideas that could contribute to our community, please contact @bjryan2 or @hilalh 
 
-[Let's get hacking!](https://github.com/IlliniHackers/start-here/wiki/What-is-Hacking%3F)
+*[Let the Hacking Begin](https://github.com/IlliniHackers/start-here/wiki/What-is-Hacking%3F)*
 
 
 
