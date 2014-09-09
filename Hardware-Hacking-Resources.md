@@ -11,7 +11,7 @@ Furthermore, Arduino gives you the ability to hack end-user products, such as [d
 
     * Bonus: [Cool Arduino comics (recommended)](http://playground.arduino.cc/uploads/Main/arduino_comic_v0004.pdf) -(hh)
 
-* [Arduino's Playground Manual & Curriculum](http://playground.arduino.cc/Main/ManualsAndCurriculum) -hh
+* [Arduino's Playground Manual & Curriculum](http://playground.arduino.cc/Main/ManualsAndCurriculum) -(hh)
 
 * [Arduino's StackExchange](http://arduino.stackexchange.com/) -(hh)
 
