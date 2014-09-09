@@ -26,17 +26,15 @@ So here are a few resources to help you craft your own meaningful definition of 
 * [Beautiful Web Typefaces](http://hellohappy.org/beautiful-web-type/): We will judge you if you use bad type -lv
 ###Web Prototyping
 
-##iOS 
-##iOS UI
+##Mobile Design
+* [10 Principles of Mobile Design](http://www.creativebloq.com/mobile/10-principles-mobile-interface-design-4122910) -lv
+*[Mobile First](http://www.lukew.com/resources/mobile_first.asp) -lv
+
+###iOS 
 * [iOS Design Cheat Sheet](http://ivomynttinen.com/blog/the-ios-7-design-cheat-sheet/): iOS Standards so your app won't get rejected (that would be embarrassing) -lv
 
-##iOS Prototyping
-
-##Android 
-###Android UI
+###Android
 * [Android Design Cheat Sheet] (http://petrnohejl.github.io/Android-Cheatsheet-For-Graphic-Designers/): Android Design guides -lv
-
-###Android Prototyping
 
 
 
