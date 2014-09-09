@@ -1,6 +1,6 @@
 ##Attention
 
-**Please refer to these rules when adding / modifying any sort of content within the wiki. Anything/anyone that does not follow this guide will be removed**
+**Please refer to these rules when adding / modifying any sort of content within the wiki. Anything/anyone that does not follow this guide shall be removed**
 
 1. **Choose Content Carefully** 
  * Don't post insulting, or illegal links
