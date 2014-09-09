@@ -10,6 +10,7 @@ Electronics & Hardware Hacks
 Mobile Development
 * [Android Development Resources](https://github.com/IlliniHackers/start-here/wiki/Android-Development-Resources)
 * [iOS Development Resources](https://github.com/IlliniHackers/start-here/wiki/iOS-Development-Resoruces)
+* [Windows Phone Resources](https://github.com/IlliniHackers/start-here/wiki/Windows-Phone-Development-Resources)
 
 Visual Hacking
 * [UI & Design Hacks](https://github.com/IlliniHackers/start-here/wiki/Design-Hacks)
