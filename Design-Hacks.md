@@ -6,9 +6,9 @@ Companies like Google, Apple, Facebook, Twitter, and Dropbox has made design an 
 [Dictionary.com](http://dictionary.reference.com/browse/design?s=t) has 15 different definitions for design. These definitions range from "to plan and fashion artsitically" to "having selfish motives". If you Google search "what is design", you get a huge spectrum of articles tackling this question. Some are really good, and some are really bad. This doesn't necessarily mean that no one knows what the fuck this design thing is, since a lot of the articles reach a similar point: **design is a method of problem solving**. But that in itself encompasses many other aspects that cannot be summed downed to just a few words (a huge perk when your friends ask you what you do). 
 
 So here are a few resources to help you craft your own meaningful definition of design:
--[Startups, This Is How Design Works](http://startupsthisishowdesignworks.com/)
--[Objectified Film](http://www.imdb.com/title/tt1241325/)
--[10 Principles of Good Design](https://www.vitsoe.com/us/about/good-design)
+-[Startups, This Is How Design Works](http://startupsthisishowdesignworks.com/) -lv
+-[Objectified Film](http://www.imdb.com/title/tt1241325/) -lv
+-[10 Principles of Good Design](https://www.vitsoe.com/us/about/good-design) -lv
 
 ###General Design
 -[Beginner's Guide to Interaction Design](http://www.uxbooth.com/articles/complete-beginners-guide-to-interaction-design/): A guide that details many aspects of interaction design, from the history of design to the current standardized design tools -lv
