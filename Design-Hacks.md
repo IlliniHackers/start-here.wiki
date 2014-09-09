@@ -9,6 +9,7 @@ So here are a few resources to help you craft your own meaningful definition of 
 * [Startups, This Is How Design Works](http://startupsthisishowdesignworks.com/)
 * [Objectified Film](http://www.imdb.com/title/tt1241325/)
 * [10 Principles of Good Design](https://www.vitsoe.com/us/about/good-design)
+* [The Design Of Everyday Things](http://itu.dk/people/miguel/DesignReadings/Readings/!other%20readings/The%20Design%20of%20Everyday%20Things%20-%20Don%20Norman.pdf) -lv
 
 ##General Design
 * [Beginner's Guide to Interaction Design](http://www.uxbooth.com/articles/complete-beginners-guide-to-interaction-design/): A guide that details many aspects of interaction design, from the history of design to the current standardized design tools -lv
@@ -19,6 +20,7 @@ So here are a few resources to help you craft your own meaningful definition of 
 * [Beautiful Web Typefaces](http://hellohappy.org/beautiful-web-type/): We will judge you if you use bad type -lv
 * [Thinking With Type](http://www.thinkingwithtype.com/) The best type book in the market -lv
 * [A Type Primer](http://www.atypeprimer.com/) -lv
+* [I'm Comic Sans Asshole](http://www.mcsweeneys.net/articles/im-comic-sans-asshole): A personification of type that parallels how we think about type -lv
 
 ####Software
 * [CS6 Illustrator Shortcuts](http://www.zerolag.com/wp-content/uploads/2013/08/Zerolag_illustrator_CS6_shortcut_key_for_screen_draft_1-21.jpg) -lv
