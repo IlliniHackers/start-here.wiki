@@ -27,7 +27,7 @@ So here are a few resources to help you craft your own meaningful definition of 
 
 ##Mobile Design
 * [10 Principles of Mobile Design](http://www.creativebloq.com/mobile/10-principles-mobile-interface-design-4122910) -lv
-*[Mobile First](http://www.lukew.com/resources/mobile_first.asp) -lv
+* [Mobile First](http://www.lukew.com/resources/mobile_first.asp) -lv
 
 ###iOS 
 * [iOS Design Cheat Sheet](http://ivomynttinen.com/blog/the-ios-7-design-cheat-sheet/): iOS Standards so your app won't get rejected (that would be embarrassing) -lv
