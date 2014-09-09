@@ -1,7 +1,7 @@
 ##What is Design?
 > Design is so many things, executed in many different ways, but the function is always the same. Whether it’s blueprints, a clever UI, a brochure, or a chair – design can help solve a visual or physical problem. _John Kane_ 
 
-Companies like Google, Apple, Facebook, Twitter, and Dropbox have made design an absolute necessity when it comes to building a successful consumer product. But what is design? Is it a logo? Is it making things 'pop'?
+Companies like Google, Apple, Facebook, Twitter, and Dropbox have made design an absolute necessity when it comes to building a successful consumer product. But what is design? Is it a logo? Is it making things 'pop?'
 
 [Dictionary.com](http://dictionary.reference.com/browse/design?s=t) has 15 different definitions for design. These definitions range from "to plan and fashion artsitically" to "having selfish motives". If you Google search "what is design", you get a huge spectrum of articles tackling this question. Some are really good, and some are really bad. This doesn't necessarily mean that no one knows what the fuck this design thing is, since a lot of the articles reach a similar point: **design is a method of problem solving**. But that in itself encompasses many other aspects that cannot be summed downed to just a few words (a huge perk when your friends ask you what you do). 
 
