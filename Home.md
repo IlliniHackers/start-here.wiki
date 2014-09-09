@@ -3,7 +3,7 @@ This wiki will serve as a collection of learning material for hacking and progra
 
 #####Make sure you read our [rules and guidelines](https://github.com/IlliniHackers/start-here/wiki/Wiki-Rules) before you begin.
 
-☻☺☻☺☻☺☻☺☻☺☻☺☻☺☻☺ 
+☻☺☻☺☻☺☻☺☻☺☻☺☻☺☻☺☻☺☻☺☻☺☻☺  
 
 **[Let the Hacking Begin](https://github.com/IlliniHackers/start-here/wiki/What-is-Hacking%3F)**
 
