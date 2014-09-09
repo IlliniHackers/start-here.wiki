@@ -15,28 +15,28 @@ So here are a few resources to help you craft your own meaningful definition of 
 * [Hack Design](https://hackdesign.org/): Do yourself a favor and subscribe to this. They send out design lessons and resources every week -lv
 * [UI vs UX](http://www.webdesignerdepot.com/2012/06/ui-vs-ux-whats-the-difference/): tl;dr UX is the cereal; UI is the spoon -lv
 
-###Typography
+####Typography
 * [Beautiful Web Typefaces](http://hellohappy.org/beautiful-web-type/): We will judge you if you use bad type -lv
 * [Thinking With Type](http://www.thinkingwithtype.com/) The best type book in the market -lv
 * [A Type Primer](http://www.atypeprimer.com/) -lv
 
-###Software
+####Software
 * [CS6 Illustrator Shortcuts](http://www.zerolag.com/wp-content/uploads/2013/08/Zerolag_illustrator_CS6_shortcut_key_for_screen_draft_1-21.jpg) -lv
 * [CS6 Photoshop Shortcuts](http://www.zerolag.com/wp-content/uploads/2013/03/ZeroLag.com_photoshop_screen_logo2.jpg) -lv
 
 ##Web Design
 * [A Practical Guide for Designing for the Web](http://www.ii-nsk.ru/files/Five%20Simple%20Steps%20-%20Designing%20for%20the%20Web.pdf): Self explanatory -lv
 
-###Responsive Web Design
+####Responsive Web Design
 * [Design Responsively](http://designresponsively.io/) -lv
 * [Reponsive Web Design Basics](https://developers.google.com/web/fundamentals/layouts/rwd-fundamentals/) -lv
 
-###Web Typography
+####Web Typography
 * [Google Web Fonts](https://www.google.com/fonts) -lv
 * [Beautiful Web Typefaces](http://hellohappy.org/beautiful-web-type/): We will judge you if you use bad type -lv
 * [Elements of Web Typography](http://webtypography.net/toc/) -lv
 
-###Prototyping & Development
+####Prototyping & Development
 * [Useful Web Plugins](http://www.unheap.com/section/inputs-forms/): An amazing resource of plugins -lv
 * [Jquery Cheat Sheet](http://oscarotero.com/jquery/) -lv
 
@@ -44,10 +44,10 @@ So here are a few resources to help you craft your own meaningful definition of 
 * [10 Principles of Mobile Design](http://www.creativebloq.com/mobile/10-principles-mobile-interface-design-4122910) -lv
 * [Mobile First](http://www.lukew.com/resources/mobile_first.asp) -lv
 
-###iOS 
+####iOS 
 * [iOS Design Cheat Sheet](http://ivomynttinen.com/blog/the-ios-7-design-cheat-sheet/): iOS Standards so your app won't get rejected (that would be embarrassing) -lv
 
-###Android
+####Android
 * [Android Design Cheat Sheet] (http://petrnohejl.github.io/Android-Cheatsheet-For-Graphic-Designers/): Android Design guides -lv
 
-##Data Visualization 
+###Data Visualization 
