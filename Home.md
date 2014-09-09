@@ -5,10 +5,7 @@ Make sure you read our [rules and guidelines](https://github.com/IlliniHackers/s
 
 ##Getting Started
 
- * [Setup your system!](https://github.com/IllinoisHackers/start-here/wiki/Getting-Started)
-
-
- * **Don't forget to check out all the cool sections we have on the right--->**
+* [Setup your system!](https://github.com/IllinoisHackers/start-here/wiki/Getting-Started)
 
 * Do not hesitate to contribute! (We are particularly lacking content in the Android and iOS section) 
 
