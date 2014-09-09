@@ -54,5 +54,6 @@ So here are a few resources to help you craft your own meaningful definition of 
 
 ##Data Visualization 
 * [Data Visualization 101](http://visage.co/data-visualization-101-design-charts-graphs/) -lv
+
 ####Tools
 * [D3.js](http://d3js.org/) -lv
