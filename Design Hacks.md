@@ -15,6 +15,8 @@ So here are a few resources to help you craft your own meaningful definition of 
 
 * [Hack Design](https://hackdesign.org/): Do yourself a favor and subscribe to this. They send out design lessons and resources every week -lv
 
+*[UI vs UX](http://www.webdesignerdepot.com/2012/06/ui-vs-ux-whats-the-difference/): tl;dr UX is the cereal; UI is the spoon -lv
+
 ###Typography
 * [Beautiful Web Typefaces](http://hellohappy.org/beautiful-web-type/): We will judge you if you use bad type -lv
 * [Thinking With Type](http://www.thinkingwithtype.com/) The best type book in the market -lv
