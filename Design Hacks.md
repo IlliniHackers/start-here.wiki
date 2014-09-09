@@ -1,7 +1,5 @@
 ##What is Design?
-> Good design can’t be achieved with glossy buttons or masterful wireframes alone. It’s a merger of all these principles into something that is meaningful and deliberate.
-
-> Just like a great business plan is nothing without expert execution, a great Photoshop mockup is nothing, for example, without careful consideration to UI or the user’s needs. 
+> Design is so many things, executed in many different ways, but the function is always the same. Whether it’s blueprints, a clever UI, a brochure, or a chair – design can help solve a visual or physical problem. _John Kane_ 
 
 Companies like Google, Apple, Facebook, Twitter, and Dropbox has made design an absolute necessity when it comes to building a successful consumer product. But what is design? Is it a logo? Is it making things 'pop'?
 
@@ -22,6 +20,7 @@ So here are a few resources to help you craft your own meaningful definition of 
 ###Typography
 * [Beautiful Web Typefaces](http://hellohappy.org/beautiful-web-type/): We will judge you if you use bad type -lv
 * [Thinking With Type](http://www.thinkingwithtype.com/) The best type book in the market -lv
+* [A Type Primer](http://www.atypeprimer.com/) -lv
 
 ##Web Design
 * [Useful Web Plugins](http://www.unheap.com/section/inputs-forms/): An amazing resource of plugins -lv
@@ -38,6 +37,5 @@ So here are a few resources to help you craft your own meaningful definition of 
 
 ###Android
 * [Android Design Cheat Sheet] (http://petrnohejl.github.io/Android-Cheatsheet-For-Graphic-Designers/): Android Design guides -lv
-
 
 
