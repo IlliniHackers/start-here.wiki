@@ -26,13 +26,16 @@ So here are a few resources to help you craft your own meaningful definition of 
 
 ##Web Design
 * [A Practical Guide for Designing for the Web](http://www.ii-nsk.ru/files/Five%20Simple%20Steps%20-%20Designing%20for%20the%20Web.pdf): Self explanatory -lv
+
 ##Responsive Web Design
 * [Design Responsively](http://designresponsively.io/) -lv
 * [Reponsive Web Design Basics](https://developers.google.com/web/fundamentals/layouts/rwd-fundamentals/) -lv
+
 ##Web Typography
 * [Google Web Fonts](https://www.google.com/fonts) -lv
 * [Beautiful Web Typefaces](http://hellohappy.org/beautiful-web-type/): We will judge you if you use bad type -lv
 * [Elements of Web Typography](http://webtypography.net/toc/) -lv
+
 ##Prototyping & Development
 * [Useful Web Plugins](http://www.unheap.com/section/inputs-forms/): An amazing resource of plugins -lv
 * [Jquery Cheat Sheet](http://oscarotero.com/jquery/) -lv
