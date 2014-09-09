@@ -21,4 +21,4 @@
  - [Markdown guide](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
  - [GitHub flavored Markdown](https://help.github.com/articles/github-flavored-markdown)
 
-* If you have **any** questions about the rules or any content on the wiki please reach out to @bjryan2 or @hilalh 
+* If you have **any** questions about the rules or any content on the wiki please reach out to _@bjryan2_ or _@hilalh_ 
