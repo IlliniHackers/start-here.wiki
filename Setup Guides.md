@@ -33,3 +33,4 @@ Linux like package manager **[Chocolatey](https://chocolatey.org/)**:
    * [Atom.io -- Multiplatform](http://atom.io/)
 
 ####3. Git & version control tools:
+   * [A short explanation about version control, Git & GitHub -- has useful links](https://dl.dropboxusercontent.com/u/26602640/Git.pdf)
