@@ -1,7 +1,7 @@
 ##What is Design?
 > Good design can’t be achieved with glossy buttons or masterful wireframes alone. It’s a merger of all these principles into something that is meaningful and deliberate.
 
-Just like a great business plan is nothing without expert execution, a great Photoshop mockup is nothing, for example, without careful consideration to UI or the user’s needs. > 
+> Just like a great business plan is nothing without expert execution, a great Photoshop mockup is nothing, for example, without careful consideration to UI or the user’s needs. 
 
 Companies like Google, Apple, Facebook, Twitter, and Dropbox has made design an absolute necessity when it comes to building a successful consumer product. But what is design? Is it a logo? Is it making things 'pop'?
 
