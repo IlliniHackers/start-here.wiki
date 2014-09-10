@@ -22,6 +22,13 @@ Node.js allows us to run Javascript on the server side in addition to the client
 Backend Frameworks are frameworks that abstract the core business logic of your application into a higher-level language. Many also include functionality for common tasks such as user authentication and database queries.
 - [Which framework/language should I use?](http://stackoverflow.com/questions/7103500/learning-web-development-django-vs-node-vs-rails-vs-others)
 
+Many Backend Frameworks follow or are an evolution of a design pattern called Model-View-Controller, or MVC.
+- Model: The program representation of the object/database you are using (e.g. Users, Products, Cars)
+- View: The visual representation of your data. This is what the web app user sees (i.e. HTML, CSS, and JS).
+- Controller: The go-between of the Model and the View. One way: takes input from the View and gives it to the Model to act upon. Other way: Gathers data from Model(s) and gives it to the View to incorporate in the visual representation. Examples: New User signup, listing all products that are less than some dollar amount, redirecting a user.
+
+[MVC Wikipedia page](http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller)
+
 ###Django
 Django is a Python-based "battries included" web framework that's great for newbs and experienced developers alike. It does a decent job of making sure you do things the right way while keeping your code organized and your site secure.
 - [Getting started with Django](https://docs.djangoproject.com/en/dev/intro/)
