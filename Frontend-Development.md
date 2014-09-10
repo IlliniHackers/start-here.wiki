@@ -19,7 +19,10 @@ jQuery is a frontend Javascript framework. It is one of the most popular JS libr
 
 Here is a simple example:
 ```
-//This program will turn all links with the 'swag' class red and fade them to a low opacity
+/*
+This program will turn all links with the 'swag' class red
+and fade them to a low opacity
+*/
 $(document).ready
 (
   function ()
