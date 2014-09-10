@@ -42,7 +42,9 @@ A boilerplate code that includes several components added to flask.
 A Ruby "batteries included" web-framework. Rails is often referred to as magic framework since it allows the developers to concentrate on the application they write, rather than on the logics of the framework itself. 
 Rails is very similar to Django as it includes common components needed for web application development
 
-- Guides will be available here
+- [Rails Tutorial](https://www.railstutorial.org/book)
+
+- [Rails for Zombies](http://railsforzombies.org)
 
 ###Sinatra
 Sinatra is the Flask equivalent in Ruby. It's a micro web-framework, and as stated above, it means that your system would be very customizable.
