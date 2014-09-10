@@ -13,3 +13,21 @@
 ###Javascipt
 - [MDN (Mozilla Developer Network)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 - [Codecademy Javascript Course](http://www.codecademy.com/en/tracks/javascript): An awesome intro to JS which has been well-tested by millions of beginner programmers - Brendan Ryan
+
+###jQuery
+jQuery is a frontend Javascript framework. It is one of the most popular JS libraries. With it, you can have much more simple and elegant interactions with HTML DOMElements. Many other libraries also piggyback off of jQuery.
+
+Here is a simple example:
+```
+//This program will turn all links with the 'swag' class red and fade them to a low opacity
+$(document).ready
+(
+  function ()
+  {
+    $('a.swag').css('color', 'red').fadeTo('slow', 0.25);
+  }
+);
+//DONE!!!
+```
+
+- [jQuery] (http://jquery.com/) - Leo Rudberg
