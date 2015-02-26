@@ -56,7 +56,6 @@ Microsoft later on decided to release a Windows supporting [software development
 
 ## Pebble
 
-## Google Glass
 
 ## Oculus Rift & Other VR Headsets
 
@@ -73,3 +72,8 @@ Microsoft later on decided to release a Windows supporting [software development
 
  - [OpenHMD (Imersive gaming library)](https://github.com/OpenHMD/OpenHMD)-(hh)
  - [libovr (C implementation of the Oculus Rift SDK)](https://github.com/ultranbrown/libovr_nsb)-(hh)
+
+
+**OSVR By Razer:**
+
+- [Build your own Consumer grade Open Soruce VR] (http://www.razerzone.com/osvr)-(hh)
