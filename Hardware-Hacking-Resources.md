@@ -55,7 +55,7 @@ Microsoft later on decided to release a Windows supporting [software development
     * [OpenKinect (libfreenect) vs OpenNI (PrimeSense based)](http://stackoverflow.com/questions/6086981/what-is-the-difference-between-openni-and-openkinect)-(hh)
 
 ## Pebble
-
+[Develop for Pebble without Python, Unix, and the hassle of setting your environment](https://cloudpebble.net)-(hh)
 
 ## Oculus Rift & Other VR Headsets
 
