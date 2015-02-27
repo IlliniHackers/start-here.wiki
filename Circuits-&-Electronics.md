@@ -6,7 +6,7 @@ Make sure that a high and a low voltage are not directly connected to each other
 
 If you've been able to follow through this guide without burning yourself/anything, then try taking a look at these resources to help you with your hack. 
 
-* http://www.allaboutcircuits.com/vol_4/index.html
-* http://powdertoy.co.uk/Wiki/W/Creating_Logic_Circuits.html
-* http://logic.ly/demo/
-* https://www.khanacademy.org/science/physics/electricity-and-magnetism/v/circuits-part-1
+* [All about circuits](http://www.allaboutcircuits.com/vol_4/index.html)
+* [Creating Logic Circuits](http://powdertoy.co.uk/Wiki/W/Creating_Logic_Circuits.html)
+* [Online Logic gate sandbox](http://logic.ly/demo/)
+* [Khan Academy on circuits](https://www.khanacademy.org/science/physics/electricity-and-magnetism/v/circuits-part-1)
