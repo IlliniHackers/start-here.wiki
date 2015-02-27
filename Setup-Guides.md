@@ -1,10 +1,10 @@
 # Set up your environment:
 To get started, you're going to need some tools on your computer. These will vary depending on your computer's Operating System. We're going to want a package manager to install programs and an IDE/Text editor to write programs.
 
-## For Mac:
+## Mac:
 * [What is the terminal?](http://www.youtube.com/watch?v=-Vl4rpZVA6I&list=UUNpkp93kWg2XKKGjfbUPnKA)
  
-## For Windows:
+## Windows:
 * [ConEmu](https://code.google.com/p/conemu-maximus5/) and [VM's](https://www.google.com/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=what%20is%20a%20virtual%20machine)
 
 * Want to get a terminal-like environment in Windows? [Check this out!](http://scotch.io/bar-talk/get-a-functional-and-sleek-console-in-windows)
@@ -12,6 +12,10 @@ To get started, you're going to need some tools on your computer. These will var
 * Linux like package manager [Chocolatey](https://chocolatey.org/)
 
 * [Cygwin](https://www.cygwin.com/)
+
+##Linux:
+* [Learning the shell](http://linuxcommand.org/lc3_learning_the_shell.php)
+* [Unix for beginners](http://www.ee.surrey.ac.uk/Teaching/Unix/)
 
 ##General:
 
