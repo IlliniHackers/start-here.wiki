@@ -1,8 +1,5 @@
 ##Illini Hackers Wiki
-This wiki will serve as a collection of learning material for hacking and programming. Use the directory on the right to navigate through our wonderful resources. 
-
-
-☻☺☻☺☻☺☻☺☻☺☻☺☻☺☻☺☻☺☻☺☻☺☻☺☻☺☻☺☻☺☻☺☻☺☻☺☻☺☻☺☻☺    
+This wiki will serve as a collection of learning material for hacking and programming. Use the directory on the right to navigate through our wonderful resources.  
 
 **[Let the Hacking Begin](https://github.com/IlliniHackers/start-here/wiki/What-is-Hacking%3F)**
 
