@@ -11,7 +11,6 @@ Want to get a terminal-like environment in Windows? **[Check this out!](http://s
 Linux like package manager **[Chocolatey](https://chocolatey.org/)**:
 
 ##General:
-###Text editors
 ####1. Legacy text editors (Vim / Emacs):
    1. Vim (System installed in various Linux distributions & OS X)
      * **[Learn Vim Progressively ](http://yannesposito.com/Scratch/en/blog/Learn-Vim-Progressively/)** **(highly recommended)**
