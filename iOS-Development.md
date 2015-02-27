@@ -12,4 +12,27 @@ If you are creating a web application, consider making your code iOS compatible 
 
 Though services like [PhoneGap](http://phonegap.com) exist, they are not recommended because it can be difficult to debug and optimize your code. It is best to write a native application if at all possible. 
 
-https://developer.apple.com/devcenter/ios/index.action
+Visit Apple's [iOS developer resources](https://developer.apple.com/devcenter/ios/index.action) to learn more. 
+
+##Resources: 
+* In-person help: Apple brings engineers to many hackathons in order to help students like you! Find them, meet them, ask them questions. Likewise, if you are using an API in your application, find the company that made that API and be sure to ask them questions about it! 
+* Community: [CocoaNuts](http://bit.ly/cocoanutsdev) is a student organization centered around iOS development. Their [Facebook group](https://www.facebook.com/groups/233144266834341/) could be a good place to form teams or find someone nearby to help. You can also try [SIGMobile](https://www-s.acm.illinois.edu/sigmobile/) for any mobile-related requests! 
+* Course: [CS193p](https://itunes.apple.com/us/course/developing-ios-8-apps-swift/id961180099) is an incredible resource from Stanford University, freely available online. Paul Hegarty is a thorough and thoughtful instructor, maintaining up-to-date content and adhering to best practices. 
+* Apple's [sample projects](https://developer.apple.com/library/ios/navigation/#section=Resource%20Types&topic=Sample%20Code) are often incredibly helpful when learning how to use a specific technology. 
+* [WWDC](https://developer.apple.com/wwdc/) is Apple's annual developer event. All sessions from this event are [recorded and published online](https://developer.apple.com/videos/). 
+
+Other resources: 
+_Warning: some resources may still use legacy languages and features. Be sure to check current best practices._
+* [CodeSchool: iOS](http://www.codeschool.com/paths/ios)
+* [NSHipster](http://nshipster.com/)
+* [Objc.io](http://objc.io/)
+* [Ray Wenderlich](http://www.raywenderlich.com/) step by step iOS app and iOS game development tutorials
+* [71Squared](http://www.71squared.com/), iOS game development 
+* [98-222 Carnegie Mellon](http://ioscourse.parseapp.com/)[created by CocoaNuts member Tyler Hedrick based on the Big Nerd Ranch Guide and CS193p]
+* [Big Nerd Ranch Guide](http://www.bignerdranch.com/we-write/)
+* [CocoaControls](https://www.cocoacontrols.com/)
+* [AppCoda](http://www.appcoda.com/) is an iOS development community
+* [Tim Isted's blog](http://www.timisted.net/blog/) "Cocoa programming and other things" 
+* [Swift Mini-Tutorials](https://www.youtube.com/user/madapperapps/videos)
+
+
