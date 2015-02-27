@@ -8,6 +8,8 @@ A developer account: https://developer.apple.com/register/index.action
 
 Some kind of iOS device: iPhone, iPad, or iPod Touch
 
+If you have all of the above, you can try to get started [here](https://developer.apple.com/library/mac/referencelibrary/GettingStarted/RoadMapOSX/books/RM_YourFirstApp_Mac/Articles/GettingStarted.html)
+
 Seem like too much to get started? Don't despair! You can get your code on iOS by making a web app. Originally this was going to be the only way to make iphone apps. The process is simple:
 1. Make a website that follows apples guidelines: https://developer.apple.com/library/safari/referencelibrary/GettingStarted/GS_iPhoneWebApp/_index.html
 2. Look at it on your iPhone's web browser (or Anriod or other smartphone)
