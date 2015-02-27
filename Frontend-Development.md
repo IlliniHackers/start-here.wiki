@@ -13,6 +13,7 @@ CSS stands for Cascading Style Sheets, and it can add some structured design to 
 - [CSS Best Practices](http://csswizardry.com/2012/11/code-smells-in-css/): A great (but opinionated) article that talks about writing clear, concise, maintainable and extensible CSS. - Achal Varma
 
 ###Javascipt
+Javascript completes the stack by adding movement to your site. It's an object-oriented language that can create interactive effects in the browser.
 - [MDN (Mozilla Developer Network)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 - [Codecademy Javascript Course](http://www.codecademy.com/en/tracks/javascript): An awesome intro to JS which has been well-tested by millions of beginner programmers - Brendan Ryan
 
