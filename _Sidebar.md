@@ -4,7 +4,7 @@ Getting Started
 * [Setup Guides](https://github.com/IlliniHackers/start-here/wiki/Setup-Guides)
 
 Electronics & Hardware Hacks
-* [Hardware Hacking Resource](https://github.com/IlliniHackers/start-here/wiki/Hardware-Hacking-Resources)
+* [Hardware Hacking](https://github.com/IlliniHackers/start-here/wiki/Hardware-Hacking-Resources)
 * [Circuits & PCBs](https://github.com/IlliniHackers/start-here/wiki/Circuits-&-Electronics)
 
 Mobile Development
