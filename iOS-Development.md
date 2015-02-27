@@ -1,8 +1,11 @@
 iOS Development is super fun. What you will need to get started:
 
 A Mac Computer: http://www.apple.com/mac/
+
 Xcode: Available in the mac app store
+
 A developer account: https://developer.apple.com/register/index.action
+
 Some kind of iOS device: iPhone, iPad, or iPod Touch
 
 Seem like too much to get started? Don't despair! You can get your code on iOS by making a web app. Originally this was going to be the only way to make iphone apps. The process is simple:
