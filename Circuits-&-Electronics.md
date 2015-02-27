@@ -8,4 +8,5 @@ If you've been able to follow through this guide without burning yourself/anythi
 
 * http://www.allaboutcircuits.com/vol_4/index.html
 * http://powdertoy.co.uk/Wiki/W/Creating_Logic_Circuits.html
+* http://logic.ly/demo/
 * https://www.khanacademy.org/science/physics/electricity-and-magnetism/v/circuits-part-1
