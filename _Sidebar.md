@@ -8,9 +8,9 @@ Electronics & Hardware Hacks
 * [Circuits & PCBs](https://github.com/IlliniHackers/start-here/wiki/Circuits-&-Electronics)
 
 Mobile Development
-* [Android Development](https://github.com/IlliniHackers/start-here/wiki/Android-Development-Resources)
-* [iOS Development](https://github.com/IlliniHackers/start-here/wiki/iOS-Development-Resoruces)
-* [Windows Phone](https://github.com/IlliniHackers/start-here/wiki/Windows-Phone-Development-Resources)
+* [Android Development](https://github.com/IlliniHackers/start-here/wiki/Android-Development)
+* [iOS Development](https://github.com/IlliniHackers/start-here/wiki/iOS-Development)
+* [Windows Phone](https://github.com/IlliniHackers/start-here/wiki/Windows-Phone-Development)
 
 Visual Hacking
 * [UI & Design Hacks](https://github.com/IlliniHackers/start-here/wiki/Design-Hacks)
