@@ -7,5 +7,5 @@ Hacking is the process of creating exciting, useful projects. It does not involv
 It is our mission as Illini Hackers to encourage an innovative culture around UIUC and Champaign-Urbana as a whole. We indulge in the sharing of ideas, networking, and creative thinking. Join us!
 
 ## How do I get involved?
-The best way to get involved with Illini Hackers is to come out to one of our "Hack Nights" and build stuff with your friends :) If you havn't already, you should also join [Illini Hackers on Facebook](https://www.facebook.com/groups/734966859882734/) to receive updates about Illini Hackers events and travel to other Hackathons.  
+The best way to get involved with Illini Hackers is to come out to one of our "Hack Nights" and build stuff with your friends :) If you haven't already, you should also join [Illini Hackers on Facebook](https://www.facebook.com/groups/734966859882734/) to receive updates about Illini Hackers events and travel to other Hackathons.  
 
